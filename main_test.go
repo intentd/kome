@@ -13,5 +13,5 @@ func TestMain(m *testing.M) {
 }
 
 func whenEquals(path, value string) condition.Conditions {
-	return condition.Conditions{{Field: path, Equals: value}}
+	return condition.Conditions{{Field: path, Compare: condition.Compare{Equals: value}}}
 }
