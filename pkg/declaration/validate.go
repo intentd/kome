@@ -379,7 +379,7 @@ func checkSelection(c checker, s Selection) {
 			if cond.Field == "" && cond.Time == nil && cond.DayOfWeek == nil && cond.Cron == "" {
 				c.err(at, "field is required")
 			}
-			if err := cond.CheckComparison(); err != nil {
+			if err := cond.Check(); err != nil {
 				c.err(at, "%v", err)
 			}
 		}
